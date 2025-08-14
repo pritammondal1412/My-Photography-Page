@@ -1,0 +1,14 @@
+*{
+    background-color: rgba(0, 255, 255, 0.881);
+    
+}
+h1{
+    color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+a{
+    position: absolute;
+    left: 50%;
+    bottom: 50px;
+    text-decoration: none;
+}

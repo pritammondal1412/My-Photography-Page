@@ -1,0 +1,27 @@
+*{
+    background-color: aliceblue;
+}
+.onerow{
+    width: 200%;
+    height: 100px;
+    display: inline-block;
+    
+}
+.onerow img{
+    width: 9.7%;
+    height: 200px;
+    border: 2px solid #000;
+}
+
+img:hover{
+    box-shadow: 2px 2px 15px #000;
+    width:15%;
+    height: 300px;
+    
+    transition: all 1s linear;
+}
+a{
+    position: absolute;
+    left: 50%;
+    text-decoration: none;
+}
